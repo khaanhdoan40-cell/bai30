@@ -1,0 +1,14 @@
+/* div p {
+  color: blue;
+}
+.loichuc p {
+  font-size: 30px;
+} */
+/* thẻ p là con của div */
+div > p {
+  color: blue;
+}
+/* thẻ p là con của block */
+block p {
+  color: red;
+}
