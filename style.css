@@ -5,10 +5,28 @@
   font-size: 30px;
 } */
 /* thẻ p là con của div */
-div > p {
+/* div > p {
+  color: blue;
+} */
+/* thẻ p là con của block */
+/* block p {
+  color: red;
+} */
+/* Chọn thẻ h2 đứng sát ngay sau thẻ h1 */
+/* h1 + h2 {
+  color: red;
+}/*
+.demo + h3 {
+  color: blue;
+} */
+
+/* .demo.demo2 + h3 {
+  color: blue;
+} */
+/* Chọn h3 đằng sau h1 */
+h1 ~ h3 {
   color: blue;
 }
-/* thẻ p là con của block */
-block p {
+div ~ div {
   color: red;
 }
